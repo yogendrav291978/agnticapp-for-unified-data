@@ -120,7 +120,7 @@ var uniqueId = toLower(uniqueString(subscription().id, environmentName, solution
 param aiDeploymentsLocation string
 
 param labInstanceId string = '@lab.LabInstance.Id'
-var solutionPrefix = 'da${labInstanceId}'
+var solutionPrefix = 'da${uniqueString(subscription().id, environmentName, solutionLocation, labInstanceId)}'
 
 @description('Name of the Azure Container Registry')
 param acrName string = isWorkshop ? 'ghcr.io/mvenkateswaramma' : 'dataagentscontainerreg.azurecr.io'

@@ -1,9 +1,9 @@
 {
-  "_comment": "This file is populated when you run 02_create_fabric_items.py",
-  "lakehouse_id": null,
-  "lakehouse_name": null,
-  "ontology_id": null,
-  "ontology_name": null,
-  "solution_name": null,
-  "created_at": null
+  "lakehouse_id": "bca18e38-dd55-483b-86e5-eda67717a8c1",
+  "lakehouse_name": "dayncz4pjhlv3ig_lakehouse_1",
+  "ontology_id": "7ddb3b91-035b-4f9d-a046-c236278b4b2c",
+  "ontology_name": "dayncz4pjhlv3ig_ontology_1",
+  "solution_name": "dayncz4pjhlv3ig",
+  "created_at": "2026-12-17T14:55:29.543995",
+  "sql_endpoint": "ckeqq2gmhrxe3iwe5w6hi2troy-tug5n2ru2epurpvrcma6fhpjva.datawarehouse.fabric.microsoft.com"
 }
